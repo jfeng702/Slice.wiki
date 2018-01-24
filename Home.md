@@ -1,6 +1,6 @@
 Welcome to the PicSure wiki!
 
-[MVP link](https://github.com/jfeng702/PicSure/wiki/MVP-List)
+[MVP list](https://github.com/jfeng702/PicSure/wiki/MVP-List)
 
 [Database Schema](https://github.com/jfeng702/PicSure/wiki/Database-Schema)
 
