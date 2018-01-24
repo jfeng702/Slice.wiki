@@ -6,7 +6,7 @@ Welcome to the PicSure wiki!
 
 [Routes](https://github.com/jfeng702/PicSure/wiki/Routes)
 
-[Sample State](https://github.com/jfeng702/PicSure/wiki/Sample-State
+[Sample State](https://github.com/jfeng702/PicSure/wiki/Sample-State)
 
 [Component Hierarchy](https://github.com/jfeng702/PicSure/wiki/Component-Hierarchy)
 
