@@ -14,7 +14,7 @@ Photos
 * * * PhotoIndexItem
 
 Photo Show
-* * PhotoShowContainer
+*  PhotoShowContainer
 * * PhotoShow
 * * CommentForm
 * * CommentItem
