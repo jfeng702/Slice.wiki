@@ -22,12 +22,12 @@ Photo Show
 
 User Show
 * `UserShowContainer`
-** `UserShow`
+* * `UserShow`
 
 Album Show
 * `AlbumShowContainer`
-** `AlbumShow`
+* * `AlbumShow`
 
 Tag Show
 * `TagShowContainer`
-** `TagShow`
+* * `TagShow`
