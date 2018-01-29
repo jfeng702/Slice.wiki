@@ -1,6 +1,7 @@
 Slice Routes
 
 Frontend Routes
+
 /login
 /signup
 /homepage - photo feed, homepage
