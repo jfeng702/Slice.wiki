@@ -4,18 +4,18 @@
 ## 2. A production README 
 ## 3. Hosting on Heroku
 ## 4. Photos
-* Users can upload and view photos.
+* Users can upload, view, edit, and delete photos.
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ## 5. Albums
-* Users can create albums and place their uploaded photos in them.
+* Users can create albums, edit, and delete them.
 * Smooth, bug-free navigation
 * Adequate and appropriate ds to demonstrate the feature
 ## 6. Comments
 * Users can add comments on any photo.
 * Smooth, bug-free navigation
 * Adequate and appropriate ds to demonstrate the feature
-## 7. Tag
+## 7. Tags
 * Users can tag photos.
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
