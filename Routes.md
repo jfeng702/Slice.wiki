@@ -1,4 +1,5 @@
 Slice Routes
+
 Frontend Routes
 /login
 /signup
@@ -7,11 +8,18 @@ Frontend Routes
 /photos/new - upload new photo
 /photo/:photoId - photo show
 /photo/:photoId/edit - update a photo
+/albums/:albumId - album show
+/albums/new - create new album
+/tags/:tagId - tag show
 
 API Endpoints
 
 users
 POST /api/users - sign up
+
+session
+POST /api/session - log in
+DELETE /api/session - log out
 
 photo
 GET /api/photo - returns relevant photo (filtered by data/params)
