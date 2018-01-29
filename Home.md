@@ -1,4 +1,4 @@
-Welcome to the PicSure wiki!
+Welcome to the Slice wiki!
 
 [MVP list](https://github.com/jfeng702/PicSure/wiki/MVP-List)
 
