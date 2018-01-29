@@ -25,7 +25,7 @@ User Show
 ** `UserShow`
 
 Album Show
-*  `AlbumShowContainer`
+* `AlbumShowContainer`
 ** `AlbumShow`
 
 Tag Show
