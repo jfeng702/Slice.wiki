@@ -1,6 +1,6 @@
-## Slice Routes
+# Slice Routes
 
-### Frontend Routes
+## Frontend Routes
 * /login
 * /signup
 * /homepage - photo feed, homepage
@@ -12,7 +12,7 @@
 * /albums/new - create new album
 * /tags/:tagId - tag show
 
-### API Endpoints
+## API Endpoints
 
 ### users
 * POST /api/users - sign up
