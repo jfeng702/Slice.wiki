@@ -11,6 +11,7 @@
 * `/albums/:albumId` - album show
 * `/albums/new` - create new album
 * `/tags/:tagId` - tag show
+* `/tags/new` - create a tag
 
 ## API Endpoints
 
@@ -24,13 +25,15 @@
 ### photo
 * GET `/api/photo` - returns relevant photo (filtered by data/params)
 * GET `/api/photo/:id` - returns photo
-* POST `/api/photo` - upload a photo
+* POST `/api/photo` - create a photo
+* PATCH `/api/photo/:id` - edit a photo
 * DELETE `/api/photo/:id` - delete a photo
 
 ### albums
 * GET `/api/users/:userId/albums` - shows user's albums
 * GET `/api/albums/:id` - shows specific album
 * POST `/api/albums` - create album
+* PATCH `/api/albums/:id` - edit an album
 * DELETE `/api/albums/:id` - delete album
 
 ### tags
