@@ -54,6 +54,6 @@ column name | data type | details
 --- | --- | ---
 id | integer | not null, primary  KEY
 body | string | not null
-photo_id | integer | not null, foreign key
+photo_id | integer | not null, foreign key, indexed
 
 
