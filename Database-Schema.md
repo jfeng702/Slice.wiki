@@ -43,11 +43,11 @@ updated_at | datetime | not null
 column name | data type | details 
 --- | --- | ---
 id | integer | not null, primary key
-photo_id | integer | not null, foreign key
+photo_id | integer | not null, foreign key, indexed
 created_at | datatime | not null
 updated_at | datetime | not null
 body | text | not null
-author_id | integer | not null, foreign key
+author_id | integer | not null, foreign key, indexed
 
 ## `tags`
 column name | data type | details 
