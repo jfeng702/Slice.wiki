@@ -1,5 +1,5 @@
 Welcome to the Slice wiki!
-https://slice-app.herokuapp.com/#/
+https://slice-app.herokuapp.com/
 
 [MVP list](https://github.com/jfeng702/PicSure/wiki/MVP-List)
 
