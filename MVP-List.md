@@ -10,11 +10,11 @@
 ## 5. Albums
 * Users can create albums, edit, and delete them.
 * Smooth, bug-free navigation
-* Adequate and appropriate ds to demonstrate the feature
+* Adequate and appropriate seeds to demonstrate the feature
 ## 6. Comments
 * Users can add comments on any photo.
 * Smooth, bug-free navigation
-* Adequate and appropriate ds to demonstrate the feature
+* Adequate and appropriate seeds to demonstrate the feature
 ## 7. Tags
 * Users can tag photos.
 * Smooth, bug-free navigation
